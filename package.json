@@ -1,0 +1,19 @@
+{
+  "name": "ready-to-use-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-grade zero-auth UI component library platform",
+  "scripts": {
+    "install:all": "npm install && npm run install:server && npm run install:client",
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed",
+    "build:client": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["ui-library", "uiverse", "components", "react", "tailwind", "mern"],
+  "author": "",
+  "license": "MIT"
+}

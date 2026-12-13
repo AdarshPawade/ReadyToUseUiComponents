@@ -1,0 +1,164 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  /* Light Mode (Secondary) — WCAG AA Compliant */
+  :root {
+    color-scheme: light;
+    --bg-page: #F8FAFC;
+    --bg-surface: #FFFFFF;
+    --bg-surface-elevated: #F1F5F9;
+    --bg-code: #0F172A;
+    --border-subtle: #E2E8F0;
+    --border-strong: #CBD5E1;
+
+    --text-primary: #0F172A;
+    --text-muted: #475569;
+    --text-code: #E2E8F0;
+
+    --accent-primary: #4F46E5;
+    --accent-primary-hover: #4338CA;
+    --accent-primary-fg: #4F46E5;
+    --accent-secondary: #06B6D4;
+    --accent-secondary-fg: #0E7490;
+    --focus-ring: rgba(79, 70, 229, 0.35);
+
+    --status-success: #047857;
+    --status-warning: #B45309;
+    --status-error: #B91C1C;
+  }
+
+  /* Dark Mode (Primary) — Deep Slate/Zinc WCAG AA Compliant */
+  .dark {
+    color-scheme: dark;
+    --bg-page: #090B10;
+    --bg-surface: #111520;
+    --bg-surface-elevated: #181D2B;
+    --bg-code: #0C0F17;
+    --border-subtle: #23293A;
+    --border-strong: #333C54;
+
+    --text-primary: #F1F5F9;
+    --text-muted: #94A3B8;
+    --text-code: #E2E8F0;
+
+    --accent-primary: #6366F1;
+    --accent-primary-hover: #4F46E5;
+    --accent-primary-fg: #818CF8;
+    --accent-secondary: #06B6D4;
+    --accent-secondary-fg: #22D3EE;
+    --focus-ring: rgba(99, 102, 241, 0.45);
+
+    --status-success: #34D399;
+    --status-warning: #FBBF24;
+    --status-error: #F87171;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Prism syntax highlighting theme */
+pre[class*="language-"] {
+  background: var(--bg-code) !important;
+  color: var(--text-code) !important;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  font-family: 'JetBrains Mono', Consolas, monospace !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+}
+
+code[class*="language-"] {
+  font-family: 'JetBrains Mono', Consolas, monospace !important;
+  text-shadow: none !important;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #64748b;
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #94a3b8;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol {
+  color: #38bdf8;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin {
+  color: #a78bfa;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+  color: #f472b6;
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+  color: #818cf8;
+}
+
+.token.function,
+.token.class-name {
+  color: #34d399;
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+  color: #fbbf24;
+}
+
+/* Hide scrollbars cleanly where needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
